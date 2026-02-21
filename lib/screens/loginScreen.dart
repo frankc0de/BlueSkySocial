@@ -1,13 +1,13 @@
 import 'package:flutter/material.dart';
 
-class loginscreen extends StatefulWidget {
-  const loginscreen({super.key});
+class loginScreen extends StatefulWidget {
+  const loginScreen({super.key});
 
   @override
-  State<loginscreen> createState() => _loginscreenState();
+  State<loginScreen> createState() => _loginScreenState();
 }
 
-class _loginscreenState extends State<loginscreen> {
+class _loginScreenState extends State<loginScreen> {
 
   final TextEditingController _userController = TextEditingController();
   final TextEditingController _passwordController = TextEditingController();
